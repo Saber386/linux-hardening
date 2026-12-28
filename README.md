@@ -21,3 +21,13 @@ sudo bash harden.sh --undo    # restore the previous settings
 | `kernel.kptr_restrict = 1` | Hides kernel addresses, which makes kernel exploits harder |
 | LLMNR off | Stops attackers on the same network from answering name lookups falsely (MITRE ATT&CK T1557.001) |
 
+## Limits
+
+- Made for Debian-based systems with systemd. I use it on Kali.
+- `dmesg` and attaching a debugger to a running program will need `sudo`.
+- It does not encrypt your disk, set up a firewall or install updates.
+- An active service is not proof that it is configured well.
+
+## License
+
+[MIT](LICENSE)
